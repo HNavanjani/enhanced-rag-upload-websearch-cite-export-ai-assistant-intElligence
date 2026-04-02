@@ -1,0 +1,36 @@
+# ── LangChain stack (pinned) ──────────────────────────────────────────────────
+langchain-community==0.0.29
+langchain-groq==0.1.5
+langchain-openai==0.1.7
+langchain-huggingface==0.0.3
+langchain-core==0.1.53
+langchain-text-splitters==0.0.2
+
+# ── LLM and embeddings ────────────────────────────────────────────────────────
+sentence-transformers
+groq
+
+# ── Vector store ──────────────────────────────────────────────────────────────
+faiss-cpu
+
+# ── Document loaders ──────────────────────────────────────────────────────────
+pypdf
+python-docx
+python-pptx
+unstructured
+Pillow
+pytesseract
+pandas
+
+# ── Web search ────────────────────────────────────────────────────────────────
+tavily-python
+
+# ── Export and reporting ──────────────────────────────────────────────────────
+reportlab
+fpdf2
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv
+rapidfuzz
+streamlit
+numpy

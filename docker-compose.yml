@@ -1,0 +1,23 @@
+version: "3.9"
+
+services:
+  rag-assistant:
+    build: .
+    image: agentic-rag-assistant
+    container_name: rag-assistant
+    ports:
+      - "8501:8501"
+
+    volumes:
+      - ./.env:/app/.env:ro
+      - ./knowledge_base:/app/knowledge_base
+      - ./app/core/indexes:/app/app/core/indexes
+      - ./outputs:/app/outputs
+
+    environment:
+      - STREAMLIT_SERVER_HEADLESS=true
+      - STREAMLIT_SERVER_PORT=8501
+      - STREAMLIT_SERVER_ADDRESS=0.0.0.0
+      - STREAMLIT_TELEMETRY_DISABLED=true
+
+    restart: unless-stopped
